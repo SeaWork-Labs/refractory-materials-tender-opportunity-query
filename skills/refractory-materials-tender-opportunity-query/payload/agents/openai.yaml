@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "耐火材料招投标商机查询"
+display_name_en: "Refractory Materials Tender Opportunity Search"
+short_description: "耐火材料招中标首页快查，核验材质牌号、理化指标、炉衬砌筑与检测验收"
+description: "查询耐火材料采购、批量或年度框架、窑炉衬里与配套中标线索，覆盖定型耐火制品（高铝砖、粘土砖、硅砖、镁砖、镁碳砖、刚玉砖、碳化硅砖、莫来石砖、轻质隔热砖）、不定形耐火材料（浇注料、捣打料、可塑料、喷涂料、耐火泥与预制件）、耐火原料（铝矾土、镁砂、刚玉、碳化硅、石墨）、功能耐火元件（滑板、水口、透气砖、塞棒）及陶瓷纤维制品、炉衬砌筑、检测检验、维保拆除与回收。默认全国近30天第1页，按需核验材质与牌号、Al2O3/MgO/SiC含量、体积密度与耐压强度、耐火度与荷重软化温度、使用温度与工况、规格尺寸与数量、砌筑部位与配套施工、质保与交期、验收与检测标准、原厂授权及价格口径；区分新料采购、框架、炉衬砌筑与整体承包、维保检修、检测年检、回收处置，不把工业炉窑设备整机、炉渣与冶金废渣、建筑保温工程与民用保温材料、建筑砖瓷砖与水泥玻璃成品、铸造黄砂型砂、硬质合金与钢材、耐火材料生产设备、窑炉工程总承包、检测仪器、软件平台及保险默认归入。分析默认近6个月并披露样本边界，不把关键词命中当确定可投商机。"
+default_prompt: "使用 $refractory-materials-tender-opportunity-query 查询耐火材料招投标商机，默认全国近30天第1页，按需核验材质牌号、理化指标与检测验收。"
+examples_zh:
+- "查询山东近30天耐火材料招投标商机，先展示第1页，按定型耐火砖、不定形浇注料、功能耐火元件和陶瓷纤维制品分类。"
+- "核验我提供的耐火材料采购公告，整理材质与牌号、Al2O3/MgO/SiC含量、体积密度与耐压强度、耐火度与荷重软化温度、使用工况、规格与数量、砌筑部位、质保验收、检测标准和价格口径。"
+- "分析耐火材料招中标情况，未指定时间时默认近6个月，区分新料采购、年度框架、炉衬砌筑、维保检修、检测年检与回收处置，并说明样本覆盖与金额可比性限制。"
+examples_en:
+- "Find refractory material tender opportunities in Shandong from the past 30 days, starting with page one and grouping shaped bricks, monolithic castables, functional components and ceramic fibre products."
+- "Check my refractory material procurement notice for grade and chemistry, Al2O3/MgO/SiC content, bulk density and crushing strength, refractoriness, service conditions, dimensions and quantity, lining area, warranty and acceptance, test standards and price basis."
+- "Analyze refractory material tenders and awards, defaulting to the past six calendar months when unspecified, separating new material purchases, annual frameworks, lining installation, maintenance, inspection and recycling while disclosing sample and amount-comparability limits."
+interface:
+  display_name: "耐火材料招投标商机查询"
+  short_description: "耐火材料招中标首页快查，核验材质牌号、理化指标、炉衬砌筑与检测验收"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $refractory-materials-tender-opportunity-query 查询耐火材料招投标商机，默认全国近30天第1页，按需核验材质牌号、理化指标与检测验收。"
